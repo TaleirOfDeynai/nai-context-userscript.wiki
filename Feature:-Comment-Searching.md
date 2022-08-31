@@ -1,13 +1,15 @@
 # The Gist
 
-- NovelAI has what it calls "comments": starting a line in the story or a lorebook entry with `##` makes it a comment.
-- But NovelAI cannot normally use keys to search comments; comments are removed before the search happens.
-- With this feature enabled (which it is by default), your keywords can search for text inside these comments and activate your lorebook entries.
-- Since a comment is removed before it is given to the AI, you can have special lorebook-only keywords that don't end up polluting the context and potentially confusing the AI.
+- NovelAI has a little known feature that it calls "comments".
+  - Starting a line in the story or a lorebook entry with `##` makes it a comment.
+  - Vanilla NovelAI removes comments before it performs the keyword search, meaning they can't be used to activate your lorebook entries.
+  - Normally, you use this feature to leave notes for yourself that the AI won't see.
+- With this feature enabled (which it is by default), your keywords can search for text inside these comments and activate your lorebook entries with them.
+  - Since a comment is removed before it is given to the AI, you can have specially formatted lorebook-only keywords that don't end up polluting the context and potentially confusing the AI.
 
-Be careful with a regular expression key like `/^## Special Sauce$/m`; the prefix and suffix are added to an entry before searching and if the prefix doesn't end with a newline, the `^` anchor may not find a comment right at the beginning of the entry.
+Be careful with a regular expression key like `/^## Special Sauce$/m`; the prefix and suffix are added to an entry before searching and if the prefix doesn't end with a newline character, the `^` anchor may not match a comment right at the beginning of the entry because it is no longer at "the start of the line" thanks to the prefix.
 
-See below for some ideas on how to make use of this feature.
+See below for some [ideas](#ideas) on how to make use of this feature.
 
 # The Details
 
