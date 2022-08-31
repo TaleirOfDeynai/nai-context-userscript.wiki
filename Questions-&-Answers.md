@@ -14,7 +14,7 @@ In particular:
 - Entries can never be inserted into the prefix or suffix of other entries; the entry will be shunted to before/after the prefix/suffix instead.
 - In the case of multiple entries with the same insertion priority, it can use extra information gathered from cascade activations to break those ties a little more intelligently.  It will try to place cascade activations after the entry that triggered them.
   - But again, **only where the insertion priority is equal to other entries**...
-  - Except when using [weighted-random selection](#weighted-random-selection).
+  - Except when using [weighted-random selection](https://github.com/TaleirOfDeynai/nai-context-userscript/wiki/Feature:-Weighted-Random-Selection).
 
 #### What happens if it breaks?
 
