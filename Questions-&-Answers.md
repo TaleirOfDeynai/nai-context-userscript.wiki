@@ -32,7 +32,7 @@ And the NovelAI devs are also completely free to change their entire private API
 
 #### Can I see how my entries are scoring with the weighted-random selection?
 
-You can enable debug logging in the [configuration options](#configuration-options) and open your browser's dev console, usually with the F12 key.  You should see a "Console" tab somewhere; this is where the debug information will be logged.
+You can enable debug logging in the [configuration options](https://github.com/TaleirOfDeynai/nai-context-userscript/wiki/Configuration-Menu#options) and open your browser's dev console, usually with the F12 key.  You should see a "Console" tab somewhere; this is where the debug information will be logged.
 
 Go to your story in NovelAI, open the "Advanced" tab in the right sidebar, and hit the "Current Context" button.  This will trigger the context builder and spew information onto the console.
 
