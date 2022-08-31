@@ -45,7 +45,7 @@ In order to control how these entries are inserted relative to each other, you s
 
 ### With Context-Groups
 
-The [context-groups feature](./feature-context-groups) makes it so that all entries are **scored and selected together** but **inserted into isolated groups which have their own position**.
+The [context-groups feature](./feature:-context-groups) makes it so that all entries are **scored and selected together** but **inserted into isolated groups which have their own position**.
 
 You should take this approach when:
 
@@ -77,7 +77,7 @@ The drawback of this mode is you can accidentally trim out much of the variabili
 - Use cascade activation sparingly and intelligently; it can be a real score booster and make a minor entry into a dominant one.  Use it when you have an entry with keywords that you doubt will get brought up casually in the story and needs the boost from related lorebook entries.
 - Each priority layer above another makes it exponentially less likely to have budget left over for it (without needing to resort to token reservations).
   - IE: all of layer `500` is selected before a single entry of layer `400`, so if layer `500` has enough entries to saturate the budget, it will drown out the entries of layer `400`.
-- If you have entries that are trying to match a commonly used character's name in addition to other unique keywords, and you want dislike how often that entry appears, you can try replacing the character's name with a [topical cascade](#idea-topical-cascade) keyword to reduce how many points that name can accrue.
+- If you have entries that are trying to match a commonly used character's name in addition to other unique keywords, and you want dislike how often that entry appears, you can try replacing the character's name with a [topical cascade](./feature:-comment-searching#topical-cascade) keyword to reduce how many points that name can accrue.
   - Matching every mention of the name in the story would add one point per match.
   - With a topical cascade, it would only match the topic of the comment once for 0.9 points or less.
   - This will decrease the points from the character's name significantly and increase the relative power of those unique keywords.
@@ -99,7 +99,7 @@ These are the current weighting functions and their intent:
   - This only applies when there is a simple majority of cascade-only entries.
   - The idea is to penalize the cascade-only entries to add a bias toward those few entries that actually matched the story.
   - This penalty is pretty unlikely to ever be used; I thought I might have a story or two where it would be relevant, but it turns out I did not, because cascading entries can still match the story, making it hard to have cascade-only activations to begin with.
-  - I left it in as a just-in-case kinda thing.  Especially in combination with [transient entries](#Idea-Transient-Entries), it might become relevant.
+  - I left it in as a just-in-case kinda thing.  Especially in combination with [transient entries](./feature:-comment-searching#transient-entries), it might become relevant.
 
 By default, these are applied like so:
 
