@@ -45,7 +45,7 @@ In order to control how these entries are inserted relative to each other, you s
 
 ### With Context-Groups
 
-The [context-groups feature](./context-groups) makes it so that all entries are **scored and selected together** but **inserted into isolated groups which have their own position**.
+The [context-groups feature](./feature-context-groups) makes it so that all entries are **scored and selected together** but **inserted into isolated groups which have their own position**.
 
 You should take this approach when:
 
