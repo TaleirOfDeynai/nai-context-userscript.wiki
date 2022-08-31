@@ -8,11 +8,11 @@
   - All entries are selected as if the sub-contexts didn't exist, but they still get inserted into the place you wanted them.
   - You lose the ability to configure a meaningful "reserved tokens" for the whole sub-context.
     - Instead, reserve tokens at the entry level instead.
-- This feature is mostly intended to work in tandem with the [weighted-random entry selection](./weighted-random-selection) feature.
+- This feature is mostly intended to work in tandem with the [weighted-random entry selection](./feature:-weighted-random-selection) feature.
 
 # The Details
 
-Context-groups are an alternative method of handling sub-contexts.  It's meant to work in tandem with the [weighted-random entry selection](./weighted-random-selection) feature by allowing lorebook entries to compete based on their apparent relevancy instead of just "insertion priority" alone.
+Context-groups are an alternative method of handling sub-contexts.  It's meant to work in tandem with the [weighted-random entry selection](./feature:-weighted-random-selection) feature by allowing lorebook entries to compete based on their apparent relevancy instead of just "insertion priority" alone.
 
 This is enabled by default.  Open the [configuration menu](/configuration menu) and use the Sub-Context → Use Context-Groups option to enable or disable the feature.
 
