@@ -1,14 +1,27 @@
 ## Comment Searching
 
-By default, NovelAI removes comments before the keywords are applied to activate your entries.  This user-script provides an option to allow comments to remain during the keyword search and remove them prior to insertion.
+### The Gist
+
+- NovelAI has what it calls "comments": starting a line in the story or a lorebook entry with `##` makes it a comment.
+- But NovelAI cannot normally use keys to search comments; comments are removed before the search happens.
+- With this feature enabled (which it is by default), your keywords can search for text inside these comments and activate your lorebook entries.
+- Since a comment is removed before it is given to the AI, you can have special lorebook-only keywords that don't end up polluting the context and potentially confusing the AI.
+
+Be careful with a regular expression key like `/^## Special Sauce$/m`; the prefix and suffix are added to an entry before searching and if the prefix doesn't end with a newline, the `^` anchor may not find a comment right at the beginning of the entry.
+
+See below for some ideas on how to make use of this feature.
+
+### The Details
+
+Vanilla NovelAI removes comments before the keywords are applied to activate your entries.  This user-script provides an option to allow comments to remain during the keyword search and remove them prior to insertion.
 
 This is enabled by default.  Open the [configuration menu](configuration-menu) and use the Activation → Search Comments option to enable or disable the feature.
 
 If you enable key-relative insertion and the match is removed because it was inside a comment, it will become relative to the nearest text that still exists instead.  This is unlike matches that are removed due to trimming.
 
-See below for some ideas on how to make use of this feature.
+### Ideas
 
-### Idea: Topical Cascade
+#### Topical Cascade
 
 Sometimes you got an entry for a concept that happens to need a lot of words to properly pick it up in all the situations you'd like.  For instance, you might have an entry for a monarch character:
 
@@ -29,7 +42,7 @@ And in the related entry, add a key that will match that comment:
 
 Unfortunately, there's no real way to restrict the keyword looking for the topic to lorebook entries and the others only to the story text.  It would be nice if you could add that kind of constraint to keywords...  Maybe I'll think about that one as a future feature.
 
-### Idea: Transient Entries
+#### Transient Entries
 
 A lot of the challenge in NovelAI when you're crafting larger, guided stories is the context getting overloaded.  Sometimes, it would be nice to have some way to rotate portions of the lorebook in and out.
 
