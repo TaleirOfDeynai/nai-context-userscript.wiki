@@ -32,7 +32,7 @@ Here are the current options and a short explanation of their function:
     - `"In Same Direction"` - The default.  Shunts in the direction indicated by the inserted entry's "insertion position" configuration; that is `-1` or less places it before the entry and `0` or more places it after the entry.
     - `"Nearest"` - Shunts to the nearest boundary of the insertion target.  So, if it was trying to insert near the start of the entry, it will be placed before it.  Otherwise, it places it after it.
   - **Early Satisfaction Threshold** (`10` by default) - When enough of the context has been assembled that there is this value or less tokens remaining to fill, the assembler will call it done there and end assembly early.
-    - Trying to fill in those last few tokens can be very expensive with larger lorebooks (it must count the tokens of at least the minimum text possible given the entry's trim settings) and this value helps to tune for performance versus completeness.
+    - Trying to fill in those last few tokens can be very expensive with larger lorebooks and this value helps to tune for performance versus completeness.  For every entry still waiting for their chance to be inserted, it must count the tokens of at least the minimum text possible given the entry's trim settings.
     - It is probable, though I did not confirm it, that any unused tokens will be used to expand the maximum AI response length instead.  I suspect this because the value for AI response length gets subtracted from the token budget available to the context builder very early on.
 - **Debugging**
   - **Enable Logging** (off by default) - Enables debug logging.
