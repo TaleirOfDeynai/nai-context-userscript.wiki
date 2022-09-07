@@ -1,4 +1,4 @@
-#### How does this work compared to vanilla NovelAI?
+### How does this work compared to vanilla NovelAI?
 
 It should be generally compatible except with lorebooks that rely on *very* specific behaviors to do some kind of crazy meta-programming.
 
@@ -16,21 +16,26 @@ In particular:
   - But again, **only where the insertion priority is equal to other entries**...
   - Except when using [weighted-random selection](https://github.com/TaleirOfDeynai/nai-context-userscript/wiki/Feature:-Weighted-Random-Selection).
 
-#### What happens if it breaks?
+### What happens if it breaks?
 
 The script uses Greasemonkey's `GM.notification` permission to inform you with a message.  It will let you know it can't work, but you will probably have to open the developer's console to see the specific reason as to why it didn't work.
 
 If it broke in a detectable way, it will attempt to recover by deferring to the vanilla NovelAI behaviors.  Hopefully, those won't also break!
 
-#### It broke; pls fix?
+### It broke; pls fix?
 
-It will just break from time-to-time.  And I will try to fix it so long as I'm still trying to use NovelAI.
+If the script has broken and I have not yet addressed it, please do one of the following:
+
+- Open an issue here.
+- Ping me in NovelAI's Discord; the `#community-research` channel is probably most appropriate.  I'm on there as "Taleir".
+
+It will just break from time-to-time and I will try to fix it so long as I'm still trying to use NovelAI, but there may be periods where I'm taking a break from it, so I may need to be notified of breaking updates to the client.
 
 NovelAI is using Webpack and although they did add some configuration to reduce the amount of work needed to maintain the hooks (at my request, thanks much!), it still sometimes changes the module IDs and I have to go manually update them.
 
 And the NovelAI devs are also completely free to change their entire private API if they want, breaking this entirely.  I'll try to keep up as long as I have interest and the ability, but until they get their official scripting API going, there is just this annoying maintenance overhead we're all going to have to cope with.
 
-#### Can I see how my entries are scoring with the weighted-random selection?
+### Can I see how my entries are scoring with the weighted-random selection?
 
 You can enable debug logging in the [configuration options](https://github.com/TaleirOfDeynai/nai-context-userscript/wiki/Configuration-Menu#options) and open your browser's dev console, usually with the F12 key.  You should see a "Console" tab somewhere; this is where the debug information will be logged.
 
